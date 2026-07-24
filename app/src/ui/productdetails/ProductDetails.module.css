@@ -1,0 +1,22 @@
+.ProductDetailsCard {
+    margin-top: 16px;
+    height: 333px;
+}
+
+.ProductDetailsCardBody {
+    display: flex;
+    flex-direction: row;
+}
+
+.DetailsLeft {
+    min-width: 230px;
+    margin-right: 100px;
+}
+
+.DetailsRight {
+    width: 400px;
+}
+
+.Details {
+    margin-bottom: 20px;
+}

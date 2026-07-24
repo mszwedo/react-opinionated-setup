@@ -1,0 +1,19 @@
+.RevenueCard {
+    margin-top: 16px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    height: 250px;
+}
+
+.ChartTitle {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.ChartContainer {
+    width: 600px;
+    height: 200px !important;
+    background-color: whitesmoke;
+    margin: 16px;
+}

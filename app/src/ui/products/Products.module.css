@@ -1,0 +1,20 @@
+
+.ProductsCard {
+    width: 40%;
+    margin: 16px;
+    height: 100%;
+}
+
+.SearchContainer {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.search {
+    width: 200px;
+}
+
+.closeIcon {
+    cursor: pointer;
+}
